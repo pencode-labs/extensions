@@ -38,6 +38,7 @@ in this repository.
 | [docker](https://github.com/pencode-labs/docker) | 从标题栏管理 Docker 容器，启动、停止、重启容器并查看自动刷新的日志。 |
 | [office-viewer](https://github.com/pencode-labs/office-viewer) | 本地只读预览 Word、Excel 和 PowerPoint 文件，支持工作表切换、连续滚动、文本选择复制、搜索与幻灯片浏览。 |
 | [quick-commands](https://github.com/pencode-labs/quick-commands) | 从编辑器标题栏运行项目的常用终端命令。支持按项目配置命令和工作目录，并在独立终端标签页中查看输出。 |
+| [web-server](https://github.com/pencode-labs/web-server) | 从状态栏启动 HTTP 服务，预览当前项目的文件。再次点击端口可停止服务。 |
 
 ## Adding an extension
 

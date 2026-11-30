@@ -34,6 +34,11 @@
       "name": "quick-commands",
       "repository": "https://github.com/pencode-labs/quick-commands",
       "description": "从编辑器标题栏运行项目的常用终端命令。支持按项目配置命令和工作目录，并在独立终端标签页中查看输出。"
+    },
+    {
+      "name": "web-server",
+      "repository": "https://github.com/pencode-labs/web-server",
+      "description": "从状态栏启动 HTTP 服务，预览当前项目的文件。再次点击端口可停止服务。"
     }
   ]
 }
